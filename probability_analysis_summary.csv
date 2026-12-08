@@ -1,0 +1,13 @@
+Metric,Value
+P(A) - West Region,0.32049229537722634
+P(B) - Technology,0.18481088653191916
+P(A Intersection B),0.05993596157694617
+P(A Given B),0.3243096913914456
+P(B Given A),0.18701217608492038
+Normal Distribution - Within 1 SD,0.682
+Normal Distribution - Within 2 SD,0.9533
+Normal Distribution - Within 3 SD,0.9972
+Binomial Success Probability,0.8062837702621573
+Average Binomial Successes,8.0322
+Population Sales Mean,229.85800083049833
+Mean of Sample Means,230.78239461666666
